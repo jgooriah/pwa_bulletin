@@ -1,0 +1,81 @@
+  <div class="bulletin">
+
+    <!-- En-tête -->
+    <header class="bulletin-header">
+      <div>
+        <p class="label">Bulletin d'évaluation</p>
+        <p class="student-name">[%prenom%] [%nom%]</p>
+      </div>
+      <img class="avatar"
+           src="[%avatar_url%]"
+           alt="Photo du joueur"
+           onerror="this.src='[%avatar_fallback%]'">
+    </header>
+
+    <!-- Identité -->
+    <div class="identity-row">
+      <div class="identity-cell">
+        <p class="field-label">Poste</p>
+        <p class="field-value">[%Poste%]</p>
+      </div>
+      <div class="identity-cell">
+        <p class="field-label">Équipe</p>
+        <p class="field-value">[%compte_nom%]</p>
+      </div>
+      <div class="identity-cell highlight">
+        <p class="field-label">Moyenne générale</p>
+        <p class="field-value">[%moyenne_generale%]</p>
+      </div>
+    </div>
+
+    <!-- Appréciations -->
+    <section class="section">
+      <h2 class="section-title">Appréciations générales</h2>
+      <div class="comments-grid">
+        <div class="comment-card">
+          <p class="domain">Tactique</p>
+          <p>[%tactique%]</p>
+        </div>
+        <div class="comment-card">
+          <p class="domain">Physique</p>
+          <p>[%physique%]</p>
+        </div>
+        <div class="comment-card">
+          <p class="domain">Technique</p>
+          <p>[%technique%]</p>
+        </div>
+        <div class="comment-card">
+          <p class="domain">Mental</p>
+          <p>[%mental%]</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Détail par domaine -->
+    <section class="section">
+      <h2 class="section-title">Technique</h2>
+      <div class="table-wrapper">[%moyenne_technique%]</div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Physique</h2>
+      <div class="table-wrapper">[%moyenne_physique%]</div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Mental</h2>
+      <div class="table-wrapper">[%moyenne_mental%]</div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Tactique</h2>
+      <div class="table-wrapper">[%moyenne_tactique%]</div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer class="bulletin-footer">
+      <span class="footer-label">Moyenne générale</span>
+      <span class="footer-average">[%moyenne_generale%]</span>
+    </footer>
+
+  </div>
